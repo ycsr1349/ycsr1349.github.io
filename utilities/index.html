@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small utilities: Morse code, an advent calendar, and what AI assistants say about a site</title>
+<meta name="description" content="An ITU-correct Morse translator, an advent calendar you fill with friends, and a tool that shows what AI assistants answer about your product.">
+<link rel="canonical" href="https://ycsr1349.github.io/utilities/">
+<style>
+  :root { --ink:#1a1a1a; --mute:#6b6b6b; --line:#e3e1dc; --bg:#fdfcf9; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:72px 24px 96px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:24px; margin-bottom:40px; }
+  h1 { font-size:1.55rem; line-height:1.3; margin:0 0 10px; letter-spacing:-0.01em; }
+  .lede { color:var(--mute); margin:0; }
+  h2 { font-size:0.78rem; text-transform:uppercase; letter-spacing:0.09em; color:var(--mute);
+       font-weight:600; margin:40px 0 14px; }
+  p { margin:0 0 16px; }
+  .card { border-top:1px solid var(--line); padding-top:18px; margin-top:18px; }
+  .card h3 { font-size:1.02rem; margin:0 0 6px; }
+  .card h3 a { color:var(--ink); text-decoration:none; border-bottom:1px solid #c9c6bf; }
+  .card .host { color:var(--mute); font-weight:400; font-size:0.86em; }
+  .card p { color:#3a3a3a; margin:6px 0 0; }
+  nav.crumbs { font-size:0.9rem; margin-bottom:28px; }
+  nav.crumbs a { color:#24406b; text-decoration:none; }
+  footer { margin-top:56px; padding-top:22px; border-top:1px solid var(--line);
+           color:var(--mute); font-size:0.88rem; }
+  a { color:#24406b; }
+  ul.index { list-style:none; padding:0; margin:0; }
+  ul.index li { border-top:1px solid var(--line); padding:16px 0; }
+  ul.index li:first-child { border-top:none; }
+  ul.index a { font-weight:600; color:var(--ink); text-decoration:none; border-bottom:1px solid #c9c6bf; }
+  ul.index span { display:block; color:var(--mute); font-size:0.9rem; margin-top:4px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="/">Small Tools Notes</a> / Small utilities</nav>
+<header>
+  <h1>Three utilities, three small problems</h1>
+  <p class="lede">Each of these exists because the obvious version of the tool gets one detail wrong.</p>
+</header>
+
+<h2>Morse code is timing, not dots</h2>
+
+<p>Most online translators give you a string of dots and dashes and stop there. Real Morse has a standard ratio &mdash; a dash is three units, the gap between letters is three units, between words seven &mdash; and audio generated without it is unreadable to anyone who actually knows Morse. That single detail is the difference between a toy and a practice tool.</p>
+
+<div class="card">
+  <h3><a href="https://morse-code-translator.org/">Morse Code Translator</a> <span class="host">morse-code-translator.org</span></h3>
+  <p>Text to Morse and back, with audio playback, a WAV download and correct ITU timing. Free, no account.</p>
+</div>
+
+<h2>An advent calendar needs two links, not a user table</h2>
+
+<p>The moment an advent calendar has accounts, it stops being something you send in a group chat. The version that works has exactly two URLs: one you share with friends to fill the doors, one private owner link that acts as the login because there is no password to reset. Doors open by date, on the visitor's clock, with a server-side check so setting the phone to December 24 does not unlock everything.</p>
+
+<div class="card">
+  <h3><a href="https://friendvent.com/">Friendvent</a> <span class="host">friendvent.com</span></h3>
+  <p>24 doors your friends fill in, opened one a day from December 1 to 24. One link, no app, no sign-up, no email.</p>
+</div>
+
+<h2>Search rankings are not the same question as what an assistant answers</h2>
+
+<p>People increasingly ask an assistant instead of a search engine, and the assistant answers with a short list of names. Whether your product is in that list is a separate measurement problem from rank tracking: different sources, different phrasing, no single results page to check.</p>
+
+<div class="card">
+  <h3><a href="https://krawlup.com/">Krawlup</a> <span class="host">krawlup.com</span></h3>
+  <p>Shows what AI assistants actually answer when someone asks about your product, and ties the answers back to changes you make. Free report, no signup.</p>
+</div>
+
+<footer>
+  <p>Built and maintained by Leo Wong. Every tool on this site runs in a browser tab with no account and no install.</p>
+</footer>
+</main>
+</body>
+</html>
