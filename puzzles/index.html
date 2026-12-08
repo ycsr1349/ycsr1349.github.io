@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Short browser games: logic puzzles and two-minute rounds</title>
+<meta name="description" content="Three browser games that finish quickly: Meowdoku, a cat logic puzzle with unique solutions; Mottle, a hide-and-seek game; and Every Last Grain.">
+<link rel="canonical" href="https://ycsr1349.github.io/puzzles/">
+<style>
+  :root { --ink:#1a1a1a; --mute:#6b6b6b; --line:#e3e1dc; --bg:#fdfcf9; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:72px 24px 96px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:24px; margin-bottom:40px; }
+  h1 { font-size:1.55rem; line-height:1.3; margin:0 0 10px; letter-spacing:-0.01em; }
+  .lede { color:var(--mute); margin:0; }
+  h2 { font-size:0.78rem; text-transform:uppercase; letter-spacing:0.09em; color:var(--mute);
+       font-weight:600; margin:40px 0 14px; }
+  p { margin:0 0 16px; }
+  .card { border-top:1px solid var(--line); padding-top:18px; margin-top:18px; }
+  .card h3 { font-size:1.02rem; margin:0 0 6px; }
+  .card h3 a { color:var(--ink); text-decoration:none; border-bottom:1px solid #c9c6bf; }
+  .card .host { color:var(--mute); font-weight:400; font-size:0.86em; }
+  .card p { color:#3a3a3a; margin:6px 0 0; }
+  nav.crumbs { font-size:0.9rem; margin-bottom:28px; }
+  nav.crumbs a { color:#24406b; text-decoration:none; }
+  footer { margin-top:56px; padding-top:22px; border-top:1px solid var(--line);
+           color:var(--mute); font-size:0.88rem; }
+  a { color:#24406b; }
+  ul.index { list-style:none; padding:0; margin:0; }
+  ul.index li { border-top:1px solid var(--line); padding:16px 0; }
+  ul.index li:first-child { border-top:none; }
+  ul.index a { font-weight:600; color:var(--ink); text-decoration:none; border-bottom:1px solid #c9c6bf; }
+  ul.index span { display:block; color:var(--mute); font-size:0.9rem; margin-top:4px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="/">Small Tools Notes</a> / Short browser games</nav>
+<header>
+  <h1>Games that fit in a coffee break</h1>
+  <p class="lede">The test I apply to a browser game: can it be understood in one screen, played without a tutorial, and finished before the coffee goes cold.</p>
+</header>
+
+<div class="card">
+  <h3><a href="https://meowdokugame.app/">Meowdoku</a> <span class="host">meowdokugame.app</span></h3>
+  <p>A cat logic puzzle: one cat per row, column and colour region, and no two cats touching, diagonally included. The part most generated puzzles get wrong is the guarantee of a single solution &mdash; without it you can reach a board that looks legal but has two answers, and the puzzle stops being a puzzle. Boards come in 5&times;5, 7&times;7 and 9&times;9.</p>
+</div>
+
+<div class="card">
+  <h3><a href="https://mottlegameonline.com/">Mottle Game</a> <span class="host">mottlegameonline.com</span></h3>
+  <p>Drag to move, release to blend into the background and stay hidden from the Seekers. The whole game is one mechanic, which is why it works on a phone: there is nothing to learn, only timing to get right.</p>
+</div>
+
+<div class="card">
+  <h3><a href="https://playeverylastgrain.com/">Every Last Grain</a> <span class="host">playeverylastgrain.com</span></h3>
+  <p>Dig the desert a kilo at a time and hunt for fourteen finds. Slow on purpose &mdash; closer to a fidget toy than a challenge, which is exactly what some evenings need.</p>
+</div>
+
+<h2>Why so small</h2>
+
+<p>A browser game competes with everything else in the tab bar. Anything that needs a tutorial has already lost. All three of these start on the first screen, keep progress in local storage rather than an account, and end &mdash; which matters more than it sounds when the alternative is an endless session.</p>
+
+<footer>
+  <p>Built and maintained by Leo Wong. Every tool on this site runs in a browser tab with no account and no install.</p>
+</footer>
+</main>
+</body>
+</html>
